@@ -1,0 +1,4 @@
+#Ignore log file
+main.log
+#Ignore dummy folder, created just for testing
+dummy_folder/
