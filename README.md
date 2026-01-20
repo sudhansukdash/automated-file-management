@@ -104,11 +104,11 @@ Python 3
 
 Libraries:
 
-os
-shutil
-logging
-datetime
-watchdog
+- os
+- shutil
+- logging
+- datetime
+- watchdog
 
 ## Future Improvements
 Configurable delay for large file handling
